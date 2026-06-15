@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Мой помощник",
+    "slug": "moi-pomoshchnik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.personal.moipomoshchnik",
+      "infoPlist": {
+        "NSUserNotificationsUsageDescription": "Уведомления нужны, чтобы вовремя показывать ваши напоминания."
+      }
+    },
+    "android": {
+      "package": "com.personal.moipomoshchnik"
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}
